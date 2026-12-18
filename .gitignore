@@ -1,0 +1,14 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# secrets and local data
+.env
+*.db
+
+# Node
+node_modules/
+dist/

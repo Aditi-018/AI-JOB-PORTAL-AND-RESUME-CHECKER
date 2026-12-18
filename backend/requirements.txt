@@ -1,0 +1,26 @@
+# Versions this project was built and tested against (Python 3.13; 3.11+ should work).
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+sqlalchemy==2.1.9
+pydantic-settings==2.16.3
+python-dotenv==1.2.4
+email-validator==2.4.0
+python-multipart==0.0.34
+pyjwt==2.15.1
+bcrypt==5.1.0
+
+# resume parsing
+pypdf==7.2.0
+python-docx==1.2.0
+
+# AI
+langchain==1.5.2
+langchain-google-genai==4.5.4
+langchain-groq==1.2.1
+# Optional providers - install only the one you set in LLM_MODEL:
+# langchain-openai==1.8.5
+# langchain-ollama==1.2.0
+
+# tests
+pytest==9.2.0
+httpx==0.29.0
